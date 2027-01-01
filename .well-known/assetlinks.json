@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.astungkaragames.ceki3d",
+      "sha256_cert_fingerprints": [
+        "DB:38:A9:52:13:44:73:92:75:4A:4D:07:4C:43:AB:92:6B:63:70:19:81:ED:D4:20:A1:8B:5F:CE:5E:16:7E:0F",
+        "E1:0A:AE:3A:7C:C9:E2:AF:25:A5:A0:29:C9:D8:53:3D:17:BC:CD:71:95:DA:B0:C5:2A:2C:BD:27:BD:1F:6E:27",
+        "69:5B:D4:00:B4:AC:C3:E1:6F:87:68:D0:E6:83:B1:7C:5A:72:8B:69:AC:85:B8:A1:AC:FC:2B:3C:18:A6:BA:9A"
+      ]
+    }
+  }
+]
